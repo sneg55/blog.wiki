@@ -1,1 +1,1 @@
-1
+[SEO Audit for E-Commerce](https://github.com/sneg55/blog/wiki/SEO-Audit-For-e-Commerce)
